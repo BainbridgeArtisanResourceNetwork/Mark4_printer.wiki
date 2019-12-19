@@ -1,0 +1,4 @@
+This is the place where we branch out to pages of various topics related to the details of the printer design. In those pages we try to record the design decisions we make. 
+
+CoreXY Belt Layout
+
