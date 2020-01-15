@@ -8,7 +8,7 @@ A _linear guide_ is a clever arrangement of a stiff rail and a block that moves 
 
 ![just the guides](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/blob/master/images/generic_xy_guides.jpg)
 
-We've labeled build surface a "surface". We really want this "surface" to be a plane - perfectly flat. We'll call it a build plan from now on. The reason is -  the software that slices our parts into layers for printing assumes the printer will print flat layers. If we print layers that aren't flat, we won't get the parts we want.  So, what do we need to do to ensure the layers are flat? Several things:
+We've labeled build surface a "surface". We really want this "surface" to be a plane - perfectly flat. We'll call it a build plane from now on. The reason is -  the software that slices our parts into layers for printing assumes the printer will print flat layers. If we print layers that aren't flat, we won't get the parts we want.  So, what do we need to do to ensure the layers are flat? Several things:
 1. The 2 _**Y GUIDE RAILS**_ in the picture need to be mounted so that both ends (and the whole middle) are all the same height above the build plane.
 2. The **_X GUIDE RAIL_** in the picture also needs to be mounted so that both ends (and the whole middle) are all the same height above the build plane. 
 3. This positioning needs to not change while the printer is in use, or gets transported, or leaned on by someone watching their part get printed.  The structure that makes 1 and 2 happen needs to be robust.
