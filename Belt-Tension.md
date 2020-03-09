@@ -13,4 +13,21 @@ So, what's the right tension? My opinion is that higher is better, as long as th
 There are two separate belts in our system and if the tension in them is not equal, there is be a constant torque on the bridge, which will try to pull it out of square with the Y-rails. This can lead to un-square parts and early failure of the bearings in the Y-Rails.
 
 ## Quantifying belt tension
-There are tools that can directly measure the tension in a belt, but we don't have one. An alternate, but effective method is to measure the vibration frequency of the belt and using the properties of the belt to calculate the tension in the belt. Acoustic frequency measurement tools apps are widely available (for instrument tuning), and we can use one of these to measure the vibration frequency of the belt. 
+There are tools that can directly measure the tension in a belt, but we don't have one. An alternate, but effective method is to measure the vibration frequency of the belt and using the properties of the belt to calculate the tension in the belt. Acoustic frequency measurement tools apps are widely available (for instrument tuning), and we can use one of these to measure the vibration frequency of the belt.
+
+The equation for the frequency of vibration of a string is well-described in this wiki page: [(wikipedia - string vibration)](https://en.wikipedia.org/wiki/String_vibration), and shown just below, where
+fn = the frequency of the nth harmonic
+n = the harmonic (we are only interested in n=1)
+L = the length of the belt segment vibrating
+T = the tension in the belt
+mu = the mass per unit length of the belt
+
+
+IMAGE GOES HERE
+
+Setting N=1 and solving for T, yields the following equation:
+
+T = 4 * mu * (l * f) ^2
+
+
+
