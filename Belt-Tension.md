@@ -23,13 +23,15 @@ T = the tension in the belt
 mu = the mass per unit length of the belt
 
 
-IMAGE GOES HERE
+![frequency equation belongs here](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/blob/master/images/wiki_belt_tension_string_vib_equation.jpg)
 
 Setting N=1 and solving for T, yields the following equation:
 
 T = 4 * mu * (l * f) ^2
 
 The belt we bought to use on used on our wood proto  is 5M long and has a mass of 65gm, which means the belt has a weight per length of has a mass of 13gm/M.
+
+![graph of tension vs freq belongs here](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/blob/master/images/wiki_belt_tension_belt_tension%20vs_frequency.jpg)
 
 Out belt tension equation is now
 
