@@ -4,3 +4,5 @@ This is the place where we branch out to pages of various topics related to the 
 
 [MDF Prototype](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/wiki/Wood-Proto)
 
+[Belt tensioning](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/wiki/Belt-Tension)
+
