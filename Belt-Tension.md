@@ -31,7 +31,6 @@ T = 4 * mu * (l * f) ^2
 
 The belt we bought to use on used on our wood proto  is 5M long and has a mass of 65gm, which means the belt has a weight per length of has a mass of 13gm/M.
 
-![graph of tension vs freq belongs here](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/blob/master/images/wiki_belt_tension_belt_tension%20vs_frequency.jpg)
 
 Out belt tension equation is now
 
@@ -40,6 +39,7 @@ T = 52gm/M * (l*f)^2
 The graph below shows Belt tension as a function of frequency for a few belt lengths. The longest (0.587M) is the length of the belt on the side of the plate (parallel to the Y-axis) and the next (0.438M) is the length of the belt across the back of the top plate.  
 
 
+![graph of tension vs freq belongs here](https://github.com/BainbridgeArtisanResourceNetwork/Mark4_printer/blob/master/images/wiki_belt_tension_belt_tension%20vs_frequency.jpg)
 
 
 
